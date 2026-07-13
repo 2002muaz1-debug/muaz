@@ -26,8 +26,7 @@ I am an **MPhil Research Scholar** with a deep passion for **Software Developmen
 ---
 
 ### 📫 Connect with Me
-- 💼 **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
-- 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+- 📧 **Email:** [2002muaz1@gmail.com](mailto:your.email@example.com)
 
 ---
 <p align="center">
